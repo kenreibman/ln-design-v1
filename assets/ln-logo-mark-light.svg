@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 140" width="720" height="140" role="img" aria-label="LN Motorsports">
+  <defs>
+    <linearGradient id="lnRedM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff2a3a"></stop>
+      <stop offset="1" stop-color="#a51019"></stop>
+    </linearGradient>
+    <linearGradient id="lnDarkM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#222226"></stop>
+      <stop offset="1" stop-color="#0e0e10"></stop>
+    </linearGradient>
+  </defs>
+  <text x="0" y="108" font-family="&#39;Arial Black&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-weight="900" font-size="128" font-style="italic" fill="url(#lnRedM)" letter-spacing="-6">LN</text>
+  <path d="M168 18 L146 124" stroke="url(#lnDarkM)" stroke-width="8" stroke-linecap="square"></path>
+  <text x="186" y="92" font-family="&#39;Arial Black&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-weight="900" font-size="64" font-style="italic" fill="url(#lnDarkM)" letter-spacing="-1">MOTORSPORTS</text>
+  <g>
+    <rect x="186" y="108" width="160" height="6" fill="#1f6fbf"></rect>
+    <rect x="346" y="108" width="160" height="6" fill="#7a2a8a"></rect>
+    <rect x="506" y="108" width="160" height="6" fill="#c41e2c"></rect>
+  </g>
+</svg>

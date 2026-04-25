@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="760" height="220" role="img" aria-label="LN Motorsports — Sport Bike / ATV / Dirt Bike &amp; Harley">
+  <defs>
+    <linearGradient id="lnRedG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff2a3a"></stop>
+      <stop offset="1" stop-color="#a51019"></stop>
+    </linearGradient>
+    <linearGradient id="lnWhiteG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"></stop>
+      <stop offset="1" stop-color="#cfd1d6"></stop>
+    </linearGradient>
+  </defs>
+
+  
+  <text x="0" y="148" font-family="&#39;Arial Black&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-weight="900" font-size="170" font-style="italic" fill="url(#lnRedG)" letter-spacing="-8">LN</text>
+
+  
+  <path d="M212 22 L186 168" stroke="url(#lnWhiteG)" stroke-width="10" stroke-linecap="square"></path>
+
+  
+  <text x="234" y="120" font-family="&#39;Arial Black&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-weight="900" font-size="84" font-style="italic" fill="url(#lnWhiteG)" letter-spacing="-1.5">MOTORSPORTS</text>
+
+  
+  <g>
+    <rect x="234" y="142" width="170" height="10" fill="#1f6fbf"></rect>
+    <rect x="404" y="142" width="170" height="10" fill="#7a2a8a"></rect>
+    <rect x="574" y="142" width="170" height="10" fill="#c41e2c"></rect>
+  </g>
+
+  
+  <text x="234" y="186" font-family="&#39;Arial Black&#39;, &#39;Helvetica Neue&#39;, sans-serif" font-weight="700" font-size="22" letter-spacing="3.6" fill="#dcdce0">SPORT BIKE / ATV / DIRT BIKE &amp; HARLEY</text>
+</svg>
